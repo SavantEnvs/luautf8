@@ -1,0 +1,9 @@
+project: savantenvs/luautf8
+target: fuzz-normalize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-normalize/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-normalize
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/luautf8
+target: fuzz-codes
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-codes/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-codes
+    libfuzzer: true
+    timeout: 5

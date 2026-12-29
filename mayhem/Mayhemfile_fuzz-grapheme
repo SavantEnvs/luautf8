@@ -1,0 +1,9 @@
+project: savantenvs/luautf8
+target: fuzz-grapheme
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-grapheme/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-grapheme
+    libfuzzer: true
+    timeout: 5
